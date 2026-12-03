@@ -13,7 +13,7 @@ constexpr const char* wlan_psk = "...";
 constexpr char* UBIDOTS_TOKEN = "...";  // your Ubidots TOKEN
 constexpr char* UBIDOTS_DEVICE = "...";  // your Ubidots DEVICE NAME
 
-constexpr long UBIDOTS_PORT = 80;  // Ubidots server port 
+constexpr uint16_t UBIDOTS_PORT = 80;  // Ubidots server port 
 
 UbidotsClient ubiClient(wifiClient, UBIDOTS_PORT, UBIDOTS_TOKEN); // initialize client
 
